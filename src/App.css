@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Add styles for smooth burger transition and scrolling */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  min-height: 100vh;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  position: relative;
+  z-index: 2;
+}
+
+/* Ensure the burger container maintains stacking context */
+.burger-target-container {
+  position: relative;
+  z-index: 60;
+}
